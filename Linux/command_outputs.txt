@@ -1,0 +1,38 @@
+/home/mohit/DeveloperPortfolio
+total 36
+drwxr-xr-x 8 mohit mohit 4096 Dec  3 04:06 .
+drwxr-x--- 8 mohit mohit 4096 Dec  3 04:06 ..
+drwxr-xr-x 7 mohit mohit 4096 Dec  3 04:06 .git
+drwxr-xr-x 2 mohit mohit 4096 Dec  3 04:06 API
+drwxr-xr-x 2 mohit mohit 4096 Dec  3 04:09 Linux
+drwxr-xr-x 2 mohit mohit 4096 Dec  3 04:06 Portfolio
+-rw-r--r-- 1 mohit mohit   20 Dec  3 04:06 README.md
+drwxr-xr-x 2 mohit mohit 4096 Dec  3 04:06 Screenshots
+drwxr-xr-x 2 mohit mohit 4096 Dec  3 04:06 ShellScripts
+Thu Dec  3 04:09:29 UTC 2026
+ 04:09:29 up 3 min,  1 user,  load average: 0.09, 0.07, 0.02
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24160 15496 ?        Ss   04:06   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  04:06   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   04:06   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  04:06   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.2  50672 23784 ?        S<s  04:06   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22432 14460 ?        Ss   04:06   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.3  0.1  34908 12152 ?        Ss   04:06   0:00 /usr/lib/systemd/systemd-udevd
+root         144  0.0  0.0   2888  2012 ?        Ss   04:06   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         151  0.0  0.0   4472  3076 ?        Ss   04:06   0:00 /usr/sbin/cron -f -P
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet 10.255.255.254/32 brd 10.255.255.254 scope global lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host proto kernel_lo 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:15:5d:a0:f4:92 brd ff:ff:ff:ff:ff:ff
+    altname enx00155da0f492
+    inet 172.21.20.134/20 brd 172.21.31.255 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::215:5dff:fea0:f492/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
