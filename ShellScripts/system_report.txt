@@ -1,0 +1,14 @@
+==============================
+ SYSTEM HEALTH REPORT - 2026-12-03
+==============================
+[USER]
+mohit
+[CPU INFO]
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+[MEMORY USAGE]
+Mem:           7.6Gi       589Mi       6.8Gi       4.1Mi       295Mi       7.0Gi
+[DISK USAGE]
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+[UPTIME]
+ 04:28:53 up 22 min,  1 user,  load average: 0.14, 0.12, 0.04
